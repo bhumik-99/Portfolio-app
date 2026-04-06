@@ -1,0 +1,112 @@
+:root {
+  --primary: #6366f1;
+  --bg-body: #f8fafc;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --nav-bg: rgba(255, 255, 255, 0.8);
+}
+
+/* DARK MODE */
+.dark {
+  --primary: #818cf8;
+  --bg-body: #000000;
+  --bg-sidebar: #0a0a0a;
+  --bg-card: #111111;
+  --text-main: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --border: #27272a;
+  --nav-bg: rgba(0, 0, 0, 0.9);
+}
+
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: var(--bg-body);
+  color: var(--text-main);
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 5%;
+  border-bottom: 1px solid var(--border);
+}
+
+nav h2 {
+  color: var(--primary);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+/* LAYOUT */
+.app-container {
+  display: flex; /* FIX */
+}
+
+/* LEFT PANEL */
+.builder-panel {
+  width: 350px;
+  padding: 20px;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border);
+}
+
+/* RIGHT */
+.preview-area {
+  flex: 1;
+  padding: 20px;
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* BUTTONS */
+.btn-row {
+  display: flex;
+  gap: 10px;
+}
+
+/* PROJECTS */
+.project-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.project-card {
+  padding: 20px;
+  background: var(--bg-card);
+  border-radius: 10px;
+}
+
+/* SKILLS */
+.skill-badge {
+  padding: 5px 10px;
+  background: var(--border);
+  border-radius: 20px;
+  margin: 5px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 40px;
+}
