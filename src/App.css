@@ -9,7 +9,7 @@
   --nav-bg: rgba(255, 255, 255, 0.8);
 }
 
-/* DARK MODE */
+
 .dark {
   --primary: #818cf8;
   --bg-body: #000000;
@@ -19,6 +19,16 @@
   --text-muted: #a1a1aa;
   --border: #27272a;
   --nav-bg: rgba(0, 0, 0, 0.9);
+}
+header h1 {
+  color: var(--text-main); 
+  font-weight: 700;
+}
+.preview-area {
+  color: var(--text-main);
+}
+:root {
+  --text-main: #020617;   
 }
 
 /* GLOBAL */
@@ -54,7 +64,7 @@ nav a {
 
 /* LAYOUT */
 .app-container {
-  display: flex; /* FIX */
+  display: flex; 
 }
 
 /* LEFT PANEL */
