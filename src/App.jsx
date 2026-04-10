@@ -15,7 +15,7 @@ export default function App() {
   const [theme, setTheme] = useState("dark");
   const [accent, setAccent] = useState("#818cf8");
 
-  // ✅ APPLY DARK MODE TO WHOLE BODY
+
   useEffect(() => {
     document.body.className = theme;
   }, [theme]);
